@@ -1,1 +1,1 @@
-Welcome to the Minhone wiki!
+Hệ thống quản lý nhà trọ của công ty MinHome 
